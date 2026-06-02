@@ -1,4 +1,6 @@
-export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3000/api';
+import { getApiBaseUrl } from '@/lib/apiUrl';
+
+export const API_URL = getApiBaseUrl();
 export const APP_NAME = 'Aquasafe CRM';
 
 export const LEAD_SOURCES = ['WEBSITE', 'WHATSAPP', 'PHONE_CALL', 'WALK_IN', 'REFERRAL'] as const;
